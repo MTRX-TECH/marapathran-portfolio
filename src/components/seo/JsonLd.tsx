@@ -1,0 +1,147 @@
+import { FAQ_ITEMS, SITE_URL } from "@/lib/seo";
+import { projects } from "@/data/projects";
+
+export default function JsonLd() {
+  const personSchema = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": `${SITE_URL}/#marapathran`,
+    name: "Marapathran",
+    givenName: "Marapathran",
+    additionalName: "V",
+    alternateName: ["Marapathran V", "Marathran", "founder.apex"],
+    url: SITE_URL,
+    image: `${SITE_URL}/images/founder.png`,
+    email: "mailto:marapathranv@gmail.com",
+    jobTitle: "Founder & CEO",
+    description:
+      "Marapathran (Marapathran V) is a systems architect, software engineer, and the Founder, CEO, and owner of MTRX TECH.",
+    worksFor: {
+      "@id": `${SITE_URL}/#mtrx-tech`,
+    },
+    owns: {
+      "@id": `${SITE_URL}/#mtrx-tech`,
+    },
+    sameAs: [
+      "https://linkedin.com/in/marapathranv",
+      "https://github.com/MTRX-TECH",
+      "https://instagram.com/founder.apex",
+      "https://instagram.com/MTRX_TECH",
+    ],
+    knowsAbout: [
+      "Systems Architecture",
+      "Full-Stack Software Engineering",
+      "SaaS Multi-Tenancy",
+      "Real-Time GPS Telemetry",
+      "IoT & Edge Computing",
+      "AI-Powered Platforms",
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+    ],
+  };
+
+  const organizationSchema = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": `${SITE_URL}/#mtrx-tech`,
+    name: "MTRX TECH",
+    url: SITE_URL,
+    logo: `${SITE_URL}/images/logo.png`,
+    slogan: "Born to Make Impact",
+    email: "mailto:marapathranv@gmail.com",
+    founder: {
+      "@id": `${SITE_URL}/#marapathran`,
+    },
+    sameAs: [
+      "https://github.com/MTRX-TECH",
+      "https://instagram.com/MTRX_TECH",
+    ],
+    description:
+      "MTRX TECH is an independent technology venture founded and owned by Marapathran, building CampusOS, MTRX FLOW, MTRX Bus Tracker, TalentTrack, CanteenPay, and connected industry software platforms.",
+  };
+
+  const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${SITE_URL}/#website`,
+    name: "Marapathran — Official Portfolio | Founder & Owner of MTRX TECH",
+    alternateName: [
+      "Marapathran Portfolio",
+      "Marathran Portfolio",
+      "MTRX TECH Portfolio",
+    ],
+    url: SITE_URL,
+    author: {
+      "@id": `${SITE_URL}/#marapathran`,
+    },
+    publisher: {
+      "@id": `${SITE_URL}/#mtrx-tech`,
+    },
+    about: {
+      "@id": `${SITE_URL}/#marapathran`,
+    },
+  };
+
+  const portfolioSchema = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "MTRX TECH Portfolio by Marapathran",
+    itemListElement: projects.map((project, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      item: {
+        "@type": "SoftwareApplication",
+        name: project.title,
+        description: project.description,
+        url: `${SITE_URL}/projects/${project.id}`,
+        image: `${SITE_URL}${project.image}`,
+        author: {
+          "@id": `${SITE_URL}/#marapathran`,
+        },
+        publisher: {
+          "@id": `${SITE_URL}/#mtrx-tech`,
+        },
+        applicationCategory: "BusinessApplication",
+      },
+    })),
+  };
+
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: FAQ_ITEMS.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(portfolioSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+    </>
+  );
+}

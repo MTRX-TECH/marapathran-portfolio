@@ -8,6 +8,7 @@ import Projects from "@/components/sections/Projects";
 import SkillsRoadmap from "@/components/sections/SkillsRoadmap";
 import Timeline from "@/components/sections/Timeline";
 import LongTermVision from "@/components/sections/LongTermVision";
+import Faq from "@/components/sections/Faq";
 import Contact from "@/components/sections/Contact";
 
 export default function Home() {
@@ -24,6 +25,7 @@ export default function Home() {
         <SkillsRoadmap />
         <Timeline />
         <LongTermVision />
+        <Faq />
         <Contact />
       </div>
 

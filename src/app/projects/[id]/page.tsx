@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, ExternalLink, Code2, Layers, Cpu, CheckCircle2, ShieldCheck, Terminal } from "lucide-react";
 import type { Metadata } from "next";
+import { SITE_KEYWORDS, SITE_URL } from "@/lib/seo";
 
 interface ProjectPageProps {
   params: Promise<{ id: string }>;
@@ -22,12 +23,37 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
   );
 
   if (!project) {
-    return { title: "Project Not Found — MARAPATHRAN V" };
+    return { title: "Project Not Found" };
   }
 
+  const title = `${project.title} — Built by Marapathran | MTRX TECH Portfolio`;
+  const canonicalUrl = `/projects/${project.id}`;
+
   return {
-    title: `${project.title} — Source & System Architecture | MARAPATHRAN V`,
-    description: project.description,
+    title,
+    description: `${project.title} by Marapathran (Founder & CEO of MTRX TECH). ${project.description}`,
+    keywords: [project.title, ...SITE_KEYWORDS, ...(project.technologies || [])],
+    alternates: {
+      canonical: canonicalUrl,
+    },
+    openGraph: {
+      title,
+      description: project.description,
+      url: `${SITE_URL}${canonicalUrl}`,
+      type: "article",
+      images: [
+        {
+          url: project.image,
+          alt: `${project.title} — MTRX TECH Portfolio by Marapathran`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description: project.description,
+      images: [project.image],
+    },
   };
 }
 
@@ -45,8 +71,59 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
   const prevProject = projectIndex > 0 ? projects[projectIndex - 1] : null;
   const nextProject = projectIndex < projects.length - 1 ? projects[projectIndex + 1] : null;
 
+  const projectJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: project.title,
+    description: project.description,
+    url: `${SITE_URL}/projects/${project.id}`,
+    image: `${SITE_URL}${project.image}`,
+    applicationCategory: "BusinessApplication",
+    author: {
+      "@id": `${SITE_URL}/#marapathran`,
+      name: "Marapathran",
+    },
+    publisher: {
+      "@id": `${SITE_URL}/#mtrx-tech`,
+      name: "MTRX TECH",
+    },
+  };
+
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Marapathran Portfolio",
+        item: SITE_URL,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Projects",
+        item: `${SITE_URL}/#projects`,
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: project.title,
+        item: `${SITE_URL}/projects/${project.id}`,
+      },
+    ],
+  };
+
   return (
     <main className="min-h-screen bg-black text-white selection:bg-[var(--color-brand-gold)] selection:text-black font-sans pb-32">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(projectJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
       {/* Top Header Navigation */}
       <header className="sticky top-0 z-50 bg-black/80 backdrop-blur-xl border-b border-white/10">
         <div className="container-custom max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">

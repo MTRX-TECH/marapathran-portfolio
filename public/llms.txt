@@ -1,0 +1,24 @@
+# Marapathran (Marapathran V) — Official Portfolio & MTRX TECH
+
+> Marapathran (Marapathran V) is a systems architect, software engineer, and the Founder, CEO, and owner of MTRX TECH. This is the official personal branding portfolio of Marapathran and the MTRX TECH product ecosystem.
+
+## Identity & Key Facts
+- **Name:** Marapathran (Marapathran V)
+- **Role:** Founder, CEO & Owner of MTRX TECH | Systems Architect | Software Engineer
+- **Organization:** MTRX TECH ("Born to Make Impact")
+- **Website:** https://marapathran.vercel.app
+- **Email:** marapathranv@gmail.com
+- **LinkedIn:** https://linkedin.com/in/marapathranv
+- **GitHub:** https://github.com/MTRX-TECH
+- **Instagram (Personal):** https://instagram.com/founder.apex
+- **Instagram (Brand):** https://instagram.com/MTRX_TECH
+
+## MTRX TECH Portfolio Projects
+- **CampusOS** (`/projects/campus-os`): AI-powered college operating system unifying academics, attendance, examinations, analytics, and role-based workflows.
+- **MTRX FLOW** (`/projects/mtrx-flow`): Developer-first agile project and work management platform built as a fast, modern Jira alternative.
+- **MTRX Bus Tracker** (`/projects/mtrx-bus-tracker`): Smartphone-powered live GPS fleet tracking system with Socket.IO streaming and ETA calculation.
+- **TalentTrack** (`/projects/talent-track`): Student milestone and campus placement readiness (PRS) platform.
+- **CanteenPay** (`/projects/canteen-pay`): Offline-first LAN college canteen payment, barcode billing, and digital wallet system.
+- **Bus Health Monitoring System** (`/projects/bus-health-monitoring`): ESP32 IoT prototype for 3-axis FFT vibration diagnostics and pothole mapping.
+- **ADRI** (`/projects/adri`): Autonomous Disaster Response Intelligence combining drone swarms, thermal imaging, and LoRa mesh networks.
+- **MTRX TECH Ecosystem** (`/projects/mtrx-tech-ecosystem`): Long-term multi-industry operating platform vision anchored by the MTRX Core Kernel.
