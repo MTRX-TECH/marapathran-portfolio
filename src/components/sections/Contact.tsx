@@ -105,7 +105,7 @@ export default function Contact() {
                   <GithubIcon /> GITHUB
                 </MagneticButton>
               </a>
-              <a href="https://instagram.com/founder.apex" target="_blank" rel="noreferrer">
+              <a href="https://instagram.com/marapathran_v" target="_blank" rel="noreferrer">
                 <MagneticButton className="px-6 py-3 text-xs border-white/20 hover:border-white flex items-center gap-2">
                   <InstagramIcon /> INSTAGRAM
                 </MagneticButton>

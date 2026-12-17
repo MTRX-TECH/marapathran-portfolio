@@ -60,7 +60,7 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="https://instagram.com/founder.apex" target="_blank" rel="noreferrer" className="flex items-center gap-3 text-sm tracking-wider text-white/70 hover:text-white transition-colors interactive">
+                <a href="https://instagram.com/marapathran_v" target="_blank" rel="noreferrer" className="flex items-center gap-3 text-sm tracking-wider text-white/70 hover:text-white transition-colors interactive">
                   <InstagramIcon /> Instagram (Personal)
                 </a>
               </li>

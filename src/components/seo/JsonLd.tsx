@@ -9,7 +9,7 @@ export default function JsonLd() {
     name: "Marapathran",
     givenName: "Marapathran",
     additionalName: "V",
-    alternateName: ["Marapathran V", "Marathran", "founder.apex"],
+    alternateName: ["Marapathran V", "Marathran", "marapathran_v"],
     url: SITE_URL,
     image: `${SITE_URL}/images/founder.png`,
     email: "mailto:marapathranv@gmail.com",
@@ -25,7 +25,7 @@ export default function JsonLd() {
     sameAs: [
       "https://linkedin.com/in/marapathranv",
       "https://github.com/MTRX-TECH",
-      "https://instagram.com/founder.apex",
+      "https://instagram.com/marapathran_v",
       "https://instagram.com/MTRX_TECH",
     ],
     knowsAbout: [

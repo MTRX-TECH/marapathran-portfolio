@@ -1,5 +1,4 @@
-export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://marapathran.vercel.app";
+export const SITE_URL = "https://marapathran.vercel.app";
 
 export const SITE_KEYWORDS = [
   "marapathran",
@@ -38,6 +37,6 @@ export const FAQ_ITEMS = [
   {
     question: "How can I contact Marapathran or MTRX TECH?",
     answer:
-      "You can reach Marapathran directly via email at marapathranv@gmail.com, connect on LinkedIn (linkedin.com/in/marapathranv), view code on GitHub (github.com/MTRX-TECH), or follow on Instagram (@founder.apex for personal updates and @MTRX_TECH for brand updates).",
+      "You can reach Marapathran directly via email at marapathranv@gmail.com, connect on LinkedIn (linkedin.com/in/marapathranv), view code on GitHub (github.com/MTRX-TECH), or follow on Instagram (@marapathran_v for personal updates and @MTRX_TECH for brand updates).",
   },
 ];
