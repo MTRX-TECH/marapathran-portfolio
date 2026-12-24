@@ -13,7 +13,7 @@ export default function JsonLd() {
     url: SITE_URL,
     image: `${SITE_URL}/images/founder.png`,
     email: "mailto:marapathranv@gmail.com",
-    jobTitle: "Founder & CEO",
+    jobTitle: "Founder, CEO & Owner of MTRX TECH",
     description:
       "Marapathran (Marapathran V) is a systems architect, software engineer, and the Founder, CEO, and owner of MTRX TECH.",
     worksFor: {
@@ -26,7 +26,6 @@ export default function JsonLd() {
       "https://linkedin.com/in/marapathranv",
       "https://github.com/MTRX-TECH",
       "https://instagram.com/marapathran_v",
-      "https://instagram.com/MTRX_TECH",
     ],
     knowsAbout: [
       "Systems Architecture",
@@ -46,10 +45,15 @@ export default function JsonLd() {
     "@type": "Organization",
     "@id": `${SITE_URL}/#mtrx-tech`,
     name: "MTRX TECH",
+    alternateName: ["MTRX", "MTRX TECH Ecosystem"],
     url: SITE_URL,
     logo: `${SITE_URL}/images/logo.png`,
     slogan: "Born to Make Impact",
     email: "mailto:marapathranv@gmail.com",
+    brand: {
+      "@type": "Brand",
+      name: "MTRX TECH",
+    },
     founder: {
       "@id": `${SITE_URL}/#marapathran`,
     },
@@ -58,7 +62,21 @@ export default function JsonLd() {
       "https://instagram.com/MTRX_TECH",
     ],
     description:
-      "MTRX TECH is an independent technology venture founded and owned by Marapathran, building CampusOS, MTRX FLOW, MTRX Bus Tracker, TalentTrack, CanteenPay, and connected industry software platforms.",
+      "MTRX TECH is an independent technology venture founded and owned by Marapathran (Marapathran V), building CampusOS, MTRX FLOW, MTRX Bus Tracker, TalentTrack, CanteenPay, and connected industry software platforms.",
+  };
+
+  const profilePageSchema = {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "@id": `${SITE_URL}/#profilepage`,
+    url: SITE_URL,
+    name: "Marapathran (Marapathran V) — Founder & Owner of MTRX TECH",
+    mainEntity: {
+      "@id": `${SITE_URL}/#marapathran`,
+    },
+    about: {
+      "@id": `${SITE_URL}/#marapathran`,
+    },
   };
 
   const websiteSchema = {
@@ -129,6 +147,10 @@ export default function JsonLd() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(profilePageSchema) }}
       />
       <script
         type="application/ld+json"
