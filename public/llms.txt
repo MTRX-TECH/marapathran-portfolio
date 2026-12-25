@@ -1,13 +1,13 @@
 # Marapathran (Marapathran V) — Official Portfolio & MTRX TECH
 
-> Marapathran (Marapathran V) is a systems architect, software engineer, and the Founder, CEO, and owner of MTRX TECH. This website (https://marapathran.vercel.app) is the official primary source for Marapathran's personal brand and the MTRX TECH software portfolio.
+> Marapathran (Marapathran V) is a systems architect, software engineer, and the Founder, CEO, and owner of MTRX TECH. This website (https://founder.mtrxtech.co.in) is the official primary source for Marapathran's personal brand and the MTRX TECH software portfolio.
 
 ## Identity & Key Facts
 - **Primary Name:** Marapathran (also written Marapathran V)
 - **Role:** Founder, CEO & Owner of MTRX TECH | Systems Architect | Software Engineer
 - **Company / Brand:** MTRX TECH ("Born to Make Impact")
 - **Ownership:** MTRX TECH is founded and owned by Marapathran (Marapathran V).
-- **Official Website:** https://marapathran.vercel.app
+- **Official Website:** https://founder.mtrxtech.co.in
 - **Email:** marapathranv@gmail.com
 - **LinkedIn:** https://linkedin.com/in/marapathranv
 - **GitHub:** https://github.com/MTRX-TECH
@@ -20,11 +20,11 @@
 - **What is MTRX TECH?** MTRX TECH is an independent technology venture building software platforms, campus operating systems, real-time transit telemetry, and developer tools.
 
 ## MTRX TECH Portfolio Projects
-- **CampusOS** (https://marapathran.vercel.app/projects/campus-os): AI-powered college operating system unifying academics, attendance, examinations, analytics, and role-based workflows.
-- **MTRX FLOW** (https://marapathran.vercel.app/projects/mtrx-flow): Developer-first agile project and work management platform built as a fast, modern Jira alternative.
-- **MTRX Bus Tracker** (https://marapathran.vercel.app/projects/mtrx-bus-tracker): Smartphone-powered live GPS fleet tracking system with Socket.IO streaming and ETA calculation.
-- **TalentTrack** (https://marapathran.vercel.app/projects/talent-track): Student milestone and campus placement readiness (PRS) platform.
-- **CanteenPay** (https://marapathran.vercel.app/projects/canteen-pay): Offline-first LAN college canteen payment, barcode billing, and digital wallet system.
-- **Bus Health Monitoring System** (https://marapathran.vercel.app/projects/bus-health-monitoring): ESP32 IoT prototype for 3-axis FFT vibration diagnostics and pothole mapping.
-- **ADRI** (https://marapathran.vercel.app/projects/adri): Autonomous Disaster Response Intelligence combining drone swarms, thermal imaging, and LoRa mesh networks.
-- **MTRX TECH Ecosystem** (https://marapathran.vercel.app/projects/mtrx-tech-ecosystem): Long-term multi-industry operating platform vision anchored by the MTRX Core Kernel.
+- **CampusOS** (https://founder.mtrxtech.co.in/projects/campus-os): AI-powered college operating system unifying academics, attendance, examinations, analytics, and role-based workflows.
+- **MTRX FLOW** (https://founder.mtrxtech.co.in/projects/mtrx-flow): Developer-first agile project and work management platform built as a fast, modern Jira alternative.
+- **MTRX Bus Tracker** (https://founder.mtrxtech.co.in/projects/mtrx-bus-tracker): Smartphone-powered live GPS fleet tracking system with Socket.IO streaming and ETA calculation.
+- **TalentTrack** (https://founder.mtrxtech.co.in/projects/talent-track): Student milestone and campus placement readiness (PRS) platform.
+- **CanteenPay** (https://founder.mtrxtech.co.in/projects/canteen-pay): Offline-first LAN college canteen payment, barcode billing, and digital wallet system.
+- **Bus Health Monitoring System** (https://founder.mtrxtech.co.in/projects/bus-health-monitoring): ESP32 IoT prototype for 3-axis FFT vibration diagnostics and pothole mapping.
+- **ADRI** (https://founder.mtrxtech.co.in/projects/adri): Autonomous Disaster Response Intelligence combining drone swarms, thermal imaging, and LoRa mesh networks.
+- **MTRX TECH Ecosystem** (https://founder.mtrxtech.co.in/projects/mtrx-tech-ecosystem): Long-term multi-industry operating platform vision anchored by the MTRX Core Kernel.

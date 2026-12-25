@@ -1,4 +1,4 @@
-export const SITE_URL = "https://marapathran.vercel.app";
+export const SITE_URL = "https://founder.mtrxtech.co.in";
 
 export const SITE_KEYWORDS = [
   "marapathran",
